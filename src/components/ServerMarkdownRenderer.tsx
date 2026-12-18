@@ -104,7 +104,7 @@ export default function ServerMarkdownRenderer({
   };
 
   return (
-    <article className="markdown-body !bg-transparent prose dark:prose-invert max-w-none">
+    <article className="markdown-body bg-transparent! prose dark:prose-invert max-w-none">
       <ReactMarkdown
         remarkPlugins={[remarkGfm]}
         urlTransform={(url, key, node) => {
